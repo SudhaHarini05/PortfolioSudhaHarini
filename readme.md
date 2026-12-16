@@ -16,7 +16,6 @@ The primary goal of this project is not only to create a professional portfolio 
 * Technical skills section
 * Project showcase
 * Education section
-* Certifications section
 * Resume preview and download
 * Dark/Light theme toggle
 * Smooth scrolling
@@ -58,7 +57,6 @@ Portfolio/
 │   ├── images/
 │   │   ├── profile/
 │   │   ├── projects/
-│   │   ├── certificates/
 │   │   └── icons/
 │   │
 │   ├── documents/
